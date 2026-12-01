@@ -4,7 +4,7 @@
 
 **I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
 
-🎓 Master's student in computer science, University of Pennsylvania · MS in materials science
+🎓 University of Pennsylvania: master's in computer science (in progress) · master's in materials science
 
 💼 Management consulting → 10 years building a shopping advisory company from zero to one (no. 1 affiliate for several major US department stores and retailers, top-5 affiliate traffic source for Amazon) → product operations at TikTok
 
