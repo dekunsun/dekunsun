@@ -6,7 +6,7 @@
 
 🎓 University of Pennsylvania: master's in computer science (in progress) · master's in materials science
 
-💼 Management consulting → 10 years building a shopping advisory company from zero to one (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → product operations at TikTok
+💼 **Management consulting** → **10 years building a shopping advisory company from zero to one** (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → **Product operations at TikTok**
 
 🔬 Founder and chief editor of [ai4s.fyi](https://ai4s.fyi), a source-linked map of AI for Science: people, research, companies and capital
 
