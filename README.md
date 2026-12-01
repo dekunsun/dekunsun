@@ -32,13 +32,13 @@ Where do AI agents lose evidence when they turn historical scientific literature
 
 Where can an agent's output be trusted, and where should a person take over?
 
-🔥 [**livelab**](https://github.com/dekunsun/livelab) - Can an AI watching a lab run tell when its evidence cannot support a verdict? With nothing stated, each of four models gave a verdict on all 30 items where only "cannot verify" was right. Includes a launch gate that states which errors are acceptable and at what rate. [Preprint](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [Results](https://dekunsun.github.io/livelab/docs/leaderboard.html)
+🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - Can an AI watching a lab run tell when its evidence cannot support a verdict? With nothing stated, each of four models gave a verdict on all 30 items where only "cannot verify" was right. Includes a launch gate that states which errors are acceptable and at what rate. [Preprint](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [Results](https://dekunsun.github.io/livelab/docs/leaderboard.html)
 
-⏱️ [**livelab2**](https://github.com/dekunsun/livelab2) - Can an agent with a look-back tool and a data budget find when an anomaly began? The primary prediction, that it beats a fixed recent window, was not shown; it did locate more onsets than a classical change detector (17 vs 8 of 25).
+⏱️ [**LiveLab 2.0**](https://github.com/dekunsun/livelab2) - Can an agent with a look-back tool and a data budget find when an anomaly began? The primary prediction, that it beats a fixed recent window, was not shown; it did locate more onsets than a classical change detector (17 vs 8 of 25).
 
 📜 [**BioEvidenceBench**](https://github.com/dekunsun/BioEvidenceBench) - Extraction, evidence grounding and name linking on historical biodiversity literature (above).
 
-🤖 [**ai-to-lab-orchestrator**](https://github.com/dekunsun/ai-to-lab-orchestrator) - A self-driving-lab prototype: an optimizer's next-experiment suggestion becomes a workflow that passes a safety gate before it runs. Documents six real defects found along the way, five of them silent.
+🤖 [**AI-to-Lab Orchestrator**](https://github.com/dekunsun/ai-to-lab-orchestrator) - A self-driving-lab prototype: an optimizer's next-experiment suggestion becomes a workflow that passes a safety gate before it runs. Documents six real defects found along the way, five of them silent.
 
 ---
 
@@ -46,7 +46,7 @@ Where can an agent's output be trusted, and where should a person take over?
 
 Reproduce the public evidence, find where it stops holding, then decide what to fund.
 
-📊 [**materials-intelligence**](https://github.com/dekunsun/materials-intelligence#english-version) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
+📊 [**Materials Intelligence**](https://github.com/dekunsun/materials-intelligence#english-version) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
 
 🧾 [**SpecLab**](https://github.com/dekunsun/SpecLab) - Turns a customer's property spec into a graded candidate list: 93,902 database entries become 20 oxides, each with its evidence stated. Of 59 registered predictions, 31 held, 24 failed and 4 could not be read.
 
@@ -54,4 +54,4 @@ Reproduce the public evidence, find where it stops holding, then decide what to 
 
 ## 🛡️ Live governance for a global short-video platform
 
-🧭 [**live-governance-agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The PRD ends with three rollout options. All data is synthetic. The README and PRD are in Chinese.
+🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The [PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.en.md) ends with three rollout options. All data is synthetic.
