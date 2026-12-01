@@ -52,6 +52,6 @@ AI 把历史科学文献变成数据时，证据是在哪一步丢的？同一�
 
 ---
 
-## 🛡️ 治理与人工审核
+## 🛡️ 全球短视频平台的直播治理
 
 🧭 [**live-governance-agent**](https://github.com/dekunsun/live-governance-agent) - 只读的治理助手，为直播策略运营里的异常做归因；助手给证据，结论由人下。微调后的 4B 开源模型归因准确率 94%–96%，不经训练的前沿模型为 79%–81%。[PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.md) 以三个上线方案收尾。全部数据为合成数据。

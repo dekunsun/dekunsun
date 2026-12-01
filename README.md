@@ -52,6 +52,6 @@ Reproduce the public evidence, find where it stops holding, then decide what to 
 
 ---
 
-## 🛡️ Governance and human review
+## 🛡️ Live governance for a global short-video platform
 
 🧭 [**live-governance-agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The [PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.md) ends with three rollout options. All data is synthetic.
