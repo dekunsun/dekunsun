@@ -46,7 +46,7 @@ Where can an agent's output be trusted, and where should a person take over?
 
 Reproduce the public evidence, find where it stops holding, then decide what to fund.
 
-📊 [**materials-intelligence**](https://github.com/dekunsun/materials-intelligence) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
+📊 [**materials-intelligence**](https://github.com/dekunsun/materials-intelligence#english-version) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
 
 🧾 [**SpecLab**](https://github.com/dekunsun/SpecLab) - Turns a customer's property spec into a graded candidate list: 93,902 database entries become 20 oxides, each with its evidence stated. Of 59 registered predictions, 31 held, 24 failed and 4 could not be read.
 
@@ -54,4 +54,4 @@ Reproduce the public evidence, find where it stops holding, then decide what to 
 
 ## 🛡️ Live governance for a global short-video platform
 
-🧭 [**live-governance-agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The [PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.md) ends with three rollout options. All data is synthetic.
+🧭 [**live-governance-agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The PRD ends with three rollout options. All data is synthetic. The README and PRD are in Chinese.
