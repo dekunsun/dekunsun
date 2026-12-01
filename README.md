@@ -1,16 +1,18 @@
 # Hi, I'm Dekun (Gloria) Sun 👋
 
-**English** · [中文](README.zh-CN.md)
-
-**I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
-
-🎓 University of Pennsylvania: master's in computer science (in progress) · master's in materials science
-
-💼 **Management consulting** → **10 years building a shopping advisory company from zero to one** (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → **Product operations at TikTok**
+**Now**
 
 🔬 Founder and chief editor of [ai4s.fyi](https://ai4s.fyi), a source-linked map of AI for Science: people, research, companies and capital
 
 🎤 LiveLab: oral presentation at AIAS+ 2026, San Francisco ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)) · BioEvidenceBench: poster at Deep Matters 2026, Imperial College London ([post](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/))
+
+🎓 Master's in computer science, University of Pennsylvania (in progress)
+
+**Previously**
+
+💼 **Management consulting** → **10 years building a shopping advisory company from zero to one** (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → **Product operations at TikTok**
+
+🎓 Master's in materials science, University of Pennsylvania
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
 

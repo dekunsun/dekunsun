@@ -1,16 +1,18 @@
 # 你好，我是孙德坤（Gloria）👋
 
-[English](README.md) · **中文**
-
-**我把 AI for Science 里的开放问题从立项带到决定。** 现在评测科学工作流里的大模型和智能体：成功标准和退出条件在每次运行前定好，每个项目以一个决定收尾，写清楚投什么、停什么、什么证据会改变这个答案。
-
-🎓 宾夕法尼亚大学：计算机硕士在读 · 材料科学硕士
-
-💼 **管理咨询** → **10 年把一家购物导购公司从 0 到 1 做起来**（美国主要百货公司和零售商的第一大 affiliate，亚马逊前五的 affiliate 流量来源；之后扩展到欧洲和澳大利亚）→ **TikTok 产品运营**
+**现在**
 
 🔬 [ai4s.fyi](https://ai4s.fyi) 创始人兼主编：一张 AI for Science 的地图，覆盖人物、研究、公司和资本，每一条都有出处
 
 🎤 LiveLab：AIAS+ 2026（旧金山）口头报告（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)）· BioEvidenceBench：Deep Matters 2026（伦敦帝国理工学院）海报（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/)）
+
+🎓 宾夕法尼亚大学计算机硕士在读
+
+**此前**
+
+💼 **管理咨询** → **10 年把一家购物导购公司从 0 到 1 做起来**（美国主要百货公司和零售商的第一大 affiliate，亚马逊前五的 affiliate 流量来源；之后扩展到欧洲和澳大利亚）→ **TikTok 产品运营**
+
+🎓 宾夕法尼亚大学材料科学硕士
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
 
