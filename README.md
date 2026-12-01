@@ -10,7 +10,7 @@
 
 🔬 Founder and chief editor of [ai4s.fyi](https://ai4s.fyi), a source-linked map of AI for Science: people, research, companies and capital
 
-🎤 Oral presentation at AIAS+ 2026, San Francisco ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)) · Poster at Deep Matters 2026, Imperial College London ([post](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/))
+🎤 LiveLab: oral presentation at AIAS+ 2026, San Francisco ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)) · BioEvidenceBench: poster at Deep Matters 2026, Imperial College London ([post](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/))
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
 

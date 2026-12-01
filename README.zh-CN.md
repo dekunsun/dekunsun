@@ -10,7 +10,7 @@
 
 🔬 [ai4s.fyi](https://ai4s.fyi) 创始人兼主编：一张 AI for Science 的地图，覆盖人物、研究、公司和资本，每一条都有出处
 
-🎤 AIAS+ 2026（旧金山）口头报告（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)）· Deep Matters 2026（伦敦帝国理工学院）海报（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/)）
+🎤 LiveLab：AIAS+ 2026（旧金山）口头报告（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)）· BioEvidenceBench：Deep Matters 2026（伦敦帝国理工学院）海报（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/)）
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
 
