@@ -1,5 +1,9 @@
 # Hi, I'm Dekun (Gloria) Sun 👋
 
+**English** · [中文](README.zh-CN.md)
+
+**I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
+
 **Now**
 
 🔬 Founder and chief editor of [ai4s.fyi](https://ai4s.fyi), a source-linked map of AI for Science: people, research, companies and capital
