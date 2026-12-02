@@ -14,7 +14,9 @@
 
 **Previously**
 
-💼 **Management consulting** → **10 years building a shopping advisory company from zero to one** (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → **User Product & Growth at TikTok Shop**
+💼 **Management consulting** → **10 years building a shopping advisory website from zero to one** → **User Product & Growth at TikTok Shop**
+
+↳ The shopping site: tens of millions of social media followers, 1M+ monthly active users, $1B+ a year in revenue generated for publishers. No. 1 affiliate for major US department stores and retailers and a top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia.
 
 🎓 Master's in materials science, University of Pennsylvania
 
