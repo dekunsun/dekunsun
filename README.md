@@ -14,7 +14,7 @@
 
 **Previously**
 
-💼 **Management consulting** → **10 years building a shopping advisory company from zero to one** (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → **Product operations at TikTok**
+💼 **Management consulting** → **10 years building a shopping advisory company from zero to one** (no. 1 affiliate for major US department stores and retailers, top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia) → **User Product & Growth at TikTok Shop**
 
 🎓 Master's in materials science, University of Pennsylvania
 
@@ -38,7 +38,7 @@ Where do AI agents lose evidence when they turn historical scientific literature
 
 Where can an agent's output be trusted, and where should a person take over?
 
-🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - Can an AI watching a lab run tell when its evidence cannot support a verdict? With nothing stated, each of four models gave a verdict on all 30 items where only "cannot verify" was right. Includes a launch gate that states which errors are acceptable and at what rate. [Preprint](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [Results](https://dekunsun.github.io/livelab/docs/leaderboard.html)
+🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - Can an AI watching a lab run tell when its evidence cannot support a verdict? With nothing stated, each of four models gave a verdict on all 30 items where only "cannot verify" was right. Stating the sensor gap and the scoring rules brought missed escalations and missed faults to 0 of 30 for Claude Opus 5.5, Gemini 3.1 Pro and GPT-6 Astra on the public set (one run each; the launch gate still needs three runs and a held-out set). The product design follows from this: the system owns the verified status, and the model explains. [Preprint](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [Results](https://dekunsun.github.io/livelab/docs/leaderboard.html)
 
 ⏱️ [**LiveLab 2.0**](https://github.com/dekunsun/livelab2) - Can an agent with a look-back tool and a data budget find when an anomaly began? The primary prediction, that it beats a fixed recent window, was not shown; it did locate more onsets than a classical change detector (17 vs 8 of 25).
 
@@ -52,7 +52,7 @@ Where can an agent's output be trusted, and where should a person take over?
 
 Reproduce the public evidence, find where it stops holding, then decide what to fund.
 
-📊 [**Materials Intelligence**](https://github.com/dekunsun/materials-intelligence#english-version) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
+📊 [**Materials Intelligence**](https://github.com/dekunsun/materials-intelligence) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
 
 🧾 [**SpecLab**](https://github.com/dekunsun/SpecLab) - Turns a customer's property spec into a graded candidate list: 93,902 database entries become 20 oxides, each with its evidence stated. Of 59 registered predictions, 31 held, 24 failed and 4 could not be read.
 

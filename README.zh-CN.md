@@ -14,7 +14,7 @@
 
 **此前**
 
-💼 **管理咨询** → **10 年把一家购物导购公司从 0 到 1 做起来**（美国主要百货公司和零售商的第一大 affiliate，亚马逊前五的 affiliate 流量来源；之后扩展到欧洲和澳大利亚）→ **TikTok 产品运营**
+💼 **管理咨询** → **10 年把一家购物导购公司从 0 到 1 做起来**（美国主要百货公司和零售商的第一大 affiliate，亚马逊前五的 affiliate 流量来源；之后扩展到欧洲和澳大利亚）→ **TikTok Shop 用户产品与增长**
 
 🎓 宾夕法尼亚大学材料科学硕士
 
@@ -38,7 +38,7 @@ AI 把历史科学文献变成数据时，证据是在哪一步丢的？同一�
 
 智能体的输出在哪里可以信，在哪里应该交给人？
 
-🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - AI 监看一次实验时，能不能判断手里的证据不足以下结论？不给任何提示时，四个模型在 30 道只能回答“无法核实”的题上全部给出了结论。项目里有一道上线门槛，写明哪些错误可以接受、可以接受到什么比例。[预印本](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [结果](https://dekunsun.github.io/livelab/docs/leaderboard.html)
+🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - AI 监看一次实验时，能不能判断手里的证据不足以下结论？不给任何提示时，四个模型在 30 道只能回答“无法核实”的题上全部给出了结论。写明传感器缺口和评分规则后，Claude Opus 5.5、Gemini 3.1 Pro 和 GPT-6 Astra 在公开集上的漏升级和漏报故障都是 30 题中 0 题（各跑一次；上线门槛还需要三次运行和留出集）。产品设计由此而来：系统负责“已核实”这个状态，模型负责解释。[预印本](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [结果](https://dekunsun.github.io/livelab/docs/leaderboard.html)
 
 ⏱️ [**LiveLab 2.0**](https://github.com/dekunsun/livelab2) - 带一个回看工具和一份数据预算的智能体，能不能找到异常从什么时候开始？主要预测（它优于固定的最近窗口）没有得到支持；它定位到的起点比经典变点检测多（25 个里 17 对 8）。
 
