@@ -2,23 +2,18 @@
 
 **English** · [中文](README.zh-CN.md)
 
-**I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
+I take open questions in AI for science from scoping to a decision. I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
 
 **Now**
 
-🔬 Founder and chief editor of [ai4s.fyi](https://ai4s.fyi), a source-linked map of AI for Science: people, research, companies and capital
-
-🎤 LiveLab: oral presentation at AIAS+ 2026, San Francisco ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)) · BioEvidenceBench: poster at Deep Matters 2026, Imperial College London ([post](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/))
-
-🎓 Master's in computer science, University of Pennsylvania (in progress)
+- 🔬 Founder & editor of [ai4s.fyi](https://ai4s.fyi) — a source-linked map of AI for Science: people, research, companies, and capital
+- 🎤 LiveLab: oral presentation at AIAS+ 2026, San Francisco ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)) · BioEvidenceBench: poster at Deep Matters 2026, Imperial College London ([post](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/))
+- 🎓 Master's in Computer Science, University of Pennsylvania (in progress)
 
 **Previously**
 
-💼 **Management consulting** → **10 years as a founding member building a shopping advisory website from zero to one** (strategy to partnerships to product) → **User Product & Growth at TikTok Shop**
-
-↳ The shopping site: tens of millions of social media followers, over a million monthly active users, over a billion dollars a year in revenue generated for publishers. No. 1 affiliate for major US department stores and retailers and a top-5 affiliate traffic source for Amazon; later expanded to Europe and Australia.
-
-🎓 Master's in materials science, University of Pennsylvania
+- 💼 Biopharma strategy consulting (IQVIA) → 10 years scaling a 0-to-1 consumer platform across the US, Europe, and Australia (top-5 Amazon affiliate; #1 for major US retailers) → User Product & Growth at TikTok Shop
+- 🎓 M.S. in Materials Science & Engineering, University of Pennsylvania
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
 

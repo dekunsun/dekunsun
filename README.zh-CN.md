@@ -2,23 +2,18 @@
 
 [English](README.md) · **中文**
 
-**我把 AI for Science 里的开放问题从立项带到决定。** 现在评测科学工作流里的大模型和智能体：成功标准和退出条件在每次运行前定好，每个项目以一个决定收尾，写清楚投什么、停什么、什么证据会改变这个答案。
+我把 AI for Science 里的开放问题从立项带到决定。现在评测科学工作流里的大模型和智能体：成功标准和退出条件在每次运行前定好，每个项目以一个决定收尾，写清楚投什么、停什么、什么证据会改变这个答案。
 
 **现在**
 
-🔬 [ai4s.fyi](https://ai4s.fyi) 创始人兼主编：一张 AI for Science 的地图，覆盖人物、研究、公司和资本，每一条都有出处
-
-🎤 LiveLab：AIAS+ 2026（旧金山）口头报告（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)）· BioEvidenceBench：Deep Matters 2026（伦敦帝国理工学院）海报（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/)）
-
-🎓 宾夕法尼亚大学计算机硕士在读
+- 🔬 [ai4s.fyi](https://ai4s.fyi) 创始人兼编辑：一张 AI for Science 的地图，覆盖人物、研究、公司和资本，每一条都有出处
+- 🎤 LiveLab：AIAS+ 2026（旧金山）口头报告（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)）· BioEvidenceBench：Deep Matters 2026（伦敦帝国理工学院）海报（[帖子](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/)）
+- 🎓 宾夕法尼亚大学计算机科学硕士在读
 
 **此前**
 
-💼 **管理咨询** → **作为创始成员，10 年把一个购物导购网站从 0 到 1 做起来**（从战略到合作再到产品）→ **TikTok Shop 用户产品与增长**
-
-↳ 购物导购网站：社交媒体粉丝数千万，月活用户百万级，每年为 publishers 带来十亿美元级收入。美国主要百货公司和零售商的第一大 affiliate，亚马逊前五的 affiliate 流量来源；之后扩展到欧洲和澳大利亚。
-
-🎓 宾夕法尼亚大学材料科学硕士
+- 💼 生物医药战略咨询（IQVIA）→ 10 年把一个消费者平台从 0 到 1 做起来，并扩展到美国、欧洲和澳大利亚（亚马逊前五的 affiliate；美国主要零售商的第一大 affiliate）→ TikTok Shop 用户产品与增长
+- 🎓 宾夕法尼亚大学材料科学与工程硕士
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
 
