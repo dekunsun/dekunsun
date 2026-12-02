@@ -12,7 +12,7 @@
 
 **Previously**
 
-- 💼 **Biopharma management consulting (IQVIA)** → **10 years as a founding member building a consumer shopping startup from 0 to 1** (top-5 affiliate traffic source for Amazon; No. 1 affiliate for many major US retailers) → **User Product & Growth at TikTok**
+- 💼 **Biopharma management consulting (IQVIA)** → **10 years as a founding member building a consumer shopping startup from 0 to 1** (became a top-5 affiliate traffic source for Amazon and the No. 1 affiliate for many major US retailers) → **User Product & Growth at TikTok**
 - 🎓 M.S. in Materials Science & Engineering, University of Pennsylvania
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
