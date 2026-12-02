@@ -2,7 +2,7 @@
 
 **English** · [中文](README.zh-CN.md)
 
-I take open questions in AI for science from scoping to a decision. I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
+**I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
 
 **Now**
 
@@ -12,7 +12,7 @@ I take open questions in AI for science from scoping to a decision. I evaluate L
 
 **Previously**
 
-- 💼 Biopharma strategy consulting (IQVIA) → 10 years scaling a 0-to-1 consumer platform across the US, Europe, and Australia (top-5 Amazon affiliate; #1 for major US retailers) → User Product & Growth at TikTok Shop
+- 💼 **Biopharma strategy consulting (IQVIA)** → **10 years as a founding member scaling a consumer shopping platform from 0 to 1 across the US, Europe, and Australia** (top-5 Amazon affiliate; #1 for major US retailers) → **User Product & Growth at TikTok Shop**
 - 🎓 M.S. in Materials Science & Engineering, University of Pennsylvania
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
