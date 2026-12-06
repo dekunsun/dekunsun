@@ -10,7 +10,7 @@
 
 **Previously**
 
-- 💼 **Biopharma management consulting (IQVIA)** → **10 years as a founding member building a consumer shopping startup from 0 to 1** → **User Product at TikTok**
+- 💼 Biopharma management consulting (IQVIA) → 10 years as a founding member building a consumer shopping startup from 0 to 1 → User Product at TikTok
 - 🎓 M.S. in Materials Science & Engineering, University of Pennsylvania
 
 🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/) · [ai4s.fyi](https://ai4s.fyi)
