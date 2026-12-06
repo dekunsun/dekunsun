@@ -1,7 +1,5 @@
 # Hi, I'm Dekun (Gloria) Sun 👋
 
-**English** · [中文](README.zh-CN.md)
-
 **I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
 
 **Now**
@@ -58,3 +56,7 @@ Reproduce the public evidence, find where it stops holding, then decide what to 
 ## 🛡️ Live governance for a global short-video platform
 
 🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The [PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.en.md) ends with three rollout options. All data is synthetic.
+
+---
+
+[中文版](README.zh-CN.md)

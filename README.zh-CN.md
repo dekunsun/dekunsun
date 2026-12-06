@@ -1,7 +1,5 @@
 # 你好，我是孙德坤（Gloria）👋
 
-[English](README.md) · **中文**
-
 **我把 AI for Science 里的开放问题从立项带到决定。** 现在评测科学工作流里的大模型和智能体：成功标准和退出条件在每次运行前定好，每个项目以一个决定收尾，写清楚投什么、停什么、什么证据会改变这个答案。
 
 **现在**
@@ -58,3 +56,7 @@ AI 把历史科学文献变成数据时，证据是在哪一步丢的？同一�
 ## 🛡️ 全球短视频平台的直播治理
 
 🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - 只读的治理助手，为直播策略运营里的异常做归因；助手给证据，结论由人下。微调后的 4B 开源模型归因准确率 94%–96%，不经训练的前沿模型为 79%–81%。[PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.md) 以三个上线方案收尾。全部数据为合成数据。
+
+---
+
+[English version](README.md)
