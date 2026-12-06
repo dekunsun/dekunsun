@@ -4,26 +4,27 @@
 
 **Now**
 
-- 🔬 Founder & editor of [ai4s.fyi](https://ai4s.fyi) — a source-linked map of AI for Science: people, research, companies, and capital
+- 🔬 Building [ai4s.fyi](https://ai4s.fyi), a source-linked map of AI for Science (people, research, companies, and capital) powered by a multi-agent synthesis pipeline
 - 🎤 LiveLab: oral presentation at AIAS+ 2026, San Francisco ([post](https://www.linkedin.com/feed/update/urn:li:activity:7525636896597663745/)) · BioEvidenceBench: poster at Deep Matters 2026, Imperial College London ([post](https://www.linkedin.com/feed/update/urn:li:activity:7532092064784887808/))
 - 🎓 Master of Applied Science in Computer Science, University of Pennsylvania (in progress)
 
 **Previously**
 
-- 💼 **Biopharma management consulting (IQVIA)** → **10 years as a founding member building a consumer shopping startup from 0 to 1** (became a top-5 affiliate traffic source for Amazon and the No. 1 affiliate for many major US retailers) → **User Product & Growth at TikTok**
+- 💼 **Biopharma management consulting (IQVIA)** → **10 years as a founding member building a consumer shopping startup from 0 to 1** → **User Product at TikTok**
 - 🎓 M.S. in Materials Science & Engineering, University of Pennsylvania
 
-🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/)
+🔗 [LinkedIn](https://www.linkedin.com/in/gloriasun/) · [ai4s.fyi](https://ai4s.fyi)
 
 ---
 
 ## 🆕 New: BioEvidenceBench
 
-Where do AI agents lose evidence when they turn historical scientific literature into data? The same pages are read as legacy OCR, modern OCR and expert transcription, with the plan pre-registered and frozen before the test pages ran.
+Where do AI agents lose evidence when they turn historical scientific literature into data? Built in collaboration with researchers at the California Academy of Sciences, the benchmark reads the same pages as legacy OCR, modern OCR, and expert transcription, with the plan pre-registered and frozen before test pages ran.
 
 - Modern OCR moved extraction value F1 from 0.60 / 0.64 to 0.95 / 0.98 on the two books.
 - After that, the loss moved to name linking: a plain GBIF lookup failed on 14 of 34 correctly extracted bird names.
-- For the next unit of spend: check whether the input text has already lost the values before paying for a larger extraction model.
+- On OCR text repair, GRPO failed through a reward shortcut that favored copying the input, while SFT lifted damaged-word repair from 4% to 40% on held-out lines from the training books.
+- For the next unit of spend: check upstream text loss and taxonomic linking before paying for a larger extraction model.
 
 📜 [**BioEvidenceBench**](https://github.com/dekunsun/BioEvidenceBench) · [Decision memo](https://github.com/dekunsun/BioEvidenceBench/blob/main/docs/product.md) · [Lessons learned](https://github.com/dekunsun/BioEvidenceBench/blob/main/docs/lessons_learned.md) · [Preprint](https://dekunsun.github.io/BioEvidenceBench/docs/preprint/preprint.html) (in progress, not peer reviewed)
 
@@ -33,11 +34,11 @@ Where do AI agents lose evidence when they turn historical scientific literature
 
 Where can an agent's output be trusted, and where should a person take over?
 
-🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - Can an AI watching a lab run tell when its evidence cannot support a verdict? With nothing stated, each of four models gave a verdict on all 30 items where only "cannot verify" was right. Stating the sensor gap and the scoring rules brought missed escalations and missed faults to 0 of 30 for Claude Opus 5.5, Gemini 3.1 Pro and GPT-6 Astra on the public set (one run each; the launch gate still needs three runs and a held-out set). The product design follows from this: the system owns the verified status, and the model explains. [Preprint](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [Results](https://dekunsun.github.io/livelab/docs/leaderboard.html)
+🔥 [**LiveLab**](https://github.com/dekunsun/livelab) - Can an AI watching a lab run tell when its evidence cannot support a verdict? Across simulated faults on 68 distillation runs, unprompted models gave a verdict in 99.7% (2,127 of 2,134) of cases the sensors could not support. Warning about missing sensors removed false verdicts on all 30 unobservable items, at the cost of missing 7–18 of 30 visible faults. Adding explicit scoring rules brought missed escalations and missed faults to 0 of 30 for Claude Opus 5.5, Gemini 3.1 Pro, and GPT-6 Astra on the public set (one run each; the launch gate still needs three runs and a held-out set). The system design follows from this: deterministic code owns the verified status, and the model explains. [Preprint](https://dekunsun.github.io/livelab/docs/preprint/preprint.html) · [Results](https://dekunsun.github.io/livelab/docs/leaderboard.html)
 
 ⏱️ [**LiveLab 2.0**](https://github.com/dekunsun/livelab2) - Can an agent with a look-back tool and a data budget find when an anomaly began? The primary prediction, that it beats a fixed recent window, was not shown; it did locate more onsets than a classical change detector (17 vs 8 of 25).
 
-📜 [**BioEvidenceBench**](https://github.com/dekunsun/BioEvidenceBench) - Extraction, evidence grounding and name linking on historical biodiversity literature (above).
+📜 [**BioEvidenceBench**](https://github.com/dekunsun/BioEvidenceBench) - Extraction, evidence grounding, name linking, and OCR repair on historical biodiversity literature (above).
 
 🤖 [**AI-to-Lab Orchestrator**](https://github.com/dekunsun/ai-to-lab-orchestrator) - A self-driving-lab prototype: an optimizer's next-experiment suggestion becomes a workflow that passes a safety gate before it runs. Documents six real defects found along the way, five of them silent.
 
@@ -47,9 +48,9 @@ Where can an agent's output be trusted, and where should a person take over?
 
 Reproduce the public evidence, find where it stops holding, then decide what to fund.
 
-📊 [**Materials Intelligence**](https://github.com/dekunsun/materials-intelligence) - A market-led strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 public stability models, adds buyer-side evidence gates, and ends in [11 investment decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions. At a 1% validation budget, 48 of the 73 picked structures at least 95% DFT-stable (random: 15.5%).
+📊 [**Materials Intelligence**](https://github.com/dekunsun/materials-intelligence) - An outside-in strategy for AI materials discovery (solid-state batteries, chip cooling, crystal stability). Re-scores 73 stability and 62 thermal-conductivity models on Matbench Discovery, backtests six selection policies on 499 measured electrolytes, runs a pre-registered CSP retraining control, and adds buyer-side evidence gates to reach [11 R&D decisions](https://github.com/dekunsun/materials-intelligence/blob/main/data/board/decisions.csv) with continue and stop conditions (moving chip cooling to "watch").
 
-🧾 [**SpecLab**](https://github.com/dekunsun/SpecLab) - Turns a customer's property spec into a graded candidate list: 93,902 database entries become 20 oxides, each with its evidence stated. Of 59 registered predictions, 31 held, 24 failed and 4 could not be read.
+🧾 [**SpecLab**](https://github.com/dekunsun/SpecLab) - Turns a customer's property spec into a graded candidate list: 93,902 database entries become 20 oxides, each with its evidence stated. Of 59 registered predictions, 31 held, 24 failed, and 4 could not be read.
 
 ---
 
