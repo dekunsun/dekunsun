@@ -1,6 +1,6 @@
 # Hi, I'm Dekun (Gloria) Sun 👋
 
-**I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
+**I take open questions in AI for science from scoping to a decision.** I evaluate LLMs and agents in scientific workflows, and post-train small open models to test what the evaluations point to. Success and exit criteria are set before each run, and each project ends in a decision: what to fund, what to stop, and what would change the answer.
 
 **Now**
 
@@ -54,9 +54,13 @@ Reproduce the public evidence, find where it stops holding, then decide what to 
 
 ---
 
-## 🛡️ Live governance for a global short-video platform
+## 🎛️ Post-training and reward design
 
-🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. A fine-tuned 4B open model reached 94–96% attribution accuracy against 79–81% for a frontier model without training. The [PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.en.md) ends with three rollout options. All data is synthetic.
+What actually changes a model's behavior: the harness, the demonstrations, or the reward?
+
+📜 [**BioEvidenceBench: training study**](https://github.com/dekunsun/BioEvidenceBench) - On real library OCR, scored against expert transcriptions: can a 0.6B model learn the repair described above? SFT taught it and kept about half its gain on a held-out French book. GRPO learned to return the input unchanged, because the reward never penalized copying; an audit found five holes in the reward, two of them only through manual review. [RL technical report](https://dekunsun.github.io/BioEvidenceBench/docs/rl_report/rl_report.html)
+
+🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - A read-only assistant that attributes anomalies in live-streaming policy operations; it returns evidence and a person makes the call. One deterministic 8-check grader is both the eval and the RL reward. Fixing the harness moved failures from tool use to judgment; demonstrations for one rare category took it from 0 of 11 to 11 of 11; 8B added only 4 tasks over 4B; GRPO added +4 / +1 / 0 tasks over three seeds. [Post-training report](https://github.com/dekunsun/live-governance-agent/blob/main/reports/posttrain_report.en.md). The [PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.en.md) ends with three rollout options. All data is synthetic.
 
 ---
 
