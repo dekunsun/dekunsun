@@ -60,7 +60,7 @@ AI 把历史科学文献变成数据时，证据是在哪一步丢的？这个�
 
 📜 [**BioEvidenceBench：训练研究**](https://github.com/dekunsun/BioEvidenceBench) - 用图书馆的真实 OCR 文本，以专家转写为标准答案：0.6B 的小模型能不能学会上面说的修复？SFT 教会了它，在一本留出的法语书上还保住了大约一半的提升。GRPO 学会了把输入原样交回，因为奖励从不惩罚照抄；奖励审计找出五个漏洞，其中两个是人工复核才发现的。[RL 技术报告](https://dekunsun.github.io/BioEvidenceBench/docs/rl_report/rl_report.html)
 
-🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - 只读的治理助手，为直播策略运营里的异常做归因；助手给证据，结论由人下。同一个确定性的 8 项评分器既是评测，也是 RL 奖励。修好交互层后，失败从工具调用转到了判断；给一个稀有类别补示范，这一类从 11 题对 0 题变成 11 题全对；8B 只比 4B 多对 4 题；GRPO 在三个随机种子上只多对 +4 / +1 / 0 题。[后训练报告](https://github.com/dekunsun/live-governance-agent/blob/main/reports/posttrain_report.md)。[PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.md) 以三个上线方案收尾。全部数据为合成数据。
+🧭 [**Live Governance Agent**](https://github.com/dekunsun/live-governance-agent) - 训练一个小的开源模型去查直播平台上的指标异常，比如处罚量或申诉量为什么突然上涨。它用只读工具收集证据，结论由人下。同一个确定性的 8 项评分器既是评测，也是 RL 奖励。修好交互层后，失败从工具调用转到了判断；给一个稀有类别补示范，这一类从 11 题对 0 题变成 11 题全对；8B 只比 4B 多对 4 题；GRPO 在三个随机种子上只多对 +4 / +1 / 0 题。[后训练报告](https://github.com/dekunsun/live-governance-agent/blob/main/reports/posttrain_report.md)。[PRD](https://github.com/dekunsun/live-governance-agent/blob/main/docs/PRD.md) 以三个上线方案收尾。全部数据为合成数据。
 
 ---
 
